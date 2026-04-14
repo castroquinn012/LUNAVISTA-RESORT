@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Luna Vista Resort</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo-area">
+        <img src="images/logo.png" class="logo" alt="Luna Vista Resort Logo">
+        <h2>Luna Vista Resort</h2>
+    </div>
+
+    <ul class="nav-menu">
+        <li><button onclick="showSection('home')">Home</button></li>
+        <li><button onclick="showSection('gallery')">Gallery</button></li>
+        <li><button onclick="showSection('about')">About Luna Vista</button></li>
+        <li><button onclick="showSection('reservation')">Reservation</button></li>
+    </ul>
+</div>
+
+<section id="home" class="section active-section">
+    <div class="hero">
+        <img src="images/banner.jpg" class="hero-img" alt="Luna Vista Resort Banner">
+        <div class="hero-text">
+            <h1>Welcome to Luna Vista Resort</h1>
+            <p>Escape into tropical paradise</p>
+        </div>
+    </div>
+
+    <section class="welcome-section">
+        <h1>Welcome to Luna Vista Resort!</h1>
+        <p>
+            Spend your dream vacation in the heart of one of the world's finest beaches.
+            Luna Vista Resort offers beachfront convenience and relaxing tropical comfort
+            for travelers seeking a peaceful escape.
+        </p>
+        <p>
+            Enjoy beautiful ocean views, luxurious accommodations, and exceptional service
+            designed to make your stay unforgettable.
+        </p>
+    </section>
+
+    <section class="highlights">
+        <h2>Resort Highlights</h2>
+
+        <div class="highlight-grid">
+            <div class="highlight-card">
+                <img src="images/rooms1.jpg" alt="Luxury Rooms">
+                <p>Luxury Rooms</p>
+            </div>
+
+            <div class="highlight-card">
+                <img src="images/pool1.jpg" alt="Infinity Pool">
+                <p>Infinity Pool</p>
+            </div>
+
+            <div class="highlight-card">
+                <img src="images/spa1.jpg" alt="Spa and Wellness">
+                <p>Spa &amp; Wellness</p>
+            </div>
+
+            <div class="highlight-card">
+                <img src="images/restaurant1.jpg" alt="Beachside Dining">
+                <p>Beachside Dining</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Plan Your Dream Vacation Today</h2>
+        <p>Experience luxury, comfort, and breathtaking ocean views at Luna Vista Resort.</p>
+        <button class="reserve-btn" onclick="showSection('reservation')">Reserve Your Stay</button>
+    </section>
+</section>
+
+<section id="gallery" class="section">
+    <section class="gallery">
+        <h1>Resort Gallery</h1>
+        <p>Explore the beauty and luxury of Luna Vista Resort.</p>
+
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/room1.jpg" alt="Ocean View Rooms">
+                <h3>Ocean View Rooms</h3>
+                <p>Enjoy breathtaking ocean views and luxury comfort.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/pool.jpg" alt="Infinity Pool">
+                <h3>Infinity Pool</h3>
+                <p>Relax in our stunning infinity pool overlooking the sea.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/spa.jpg" alt="Luxury Spa">
+                <h3>Luxury Spa</h3>
+                <p>Rejuvenate your body and mind with our spa services.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/restaurant.jpg" alt="Beachside Dining">
+                <h3>Beachside Dining</h3>
+                <p>Enjoy fresh tropical cuisine by the beach.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/banner.jpg" alt="Resort Views">
+                <h3>Resort Views</h3>
+                <p>Experience the beauty of our tropical paradise.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/room2.jpg" alt="Luxury Suites">
+                <h3>Luxury Suites</h3>
+                <p>Spacious rooms designed for comfort and elegance.</p>
+            </div>
+        </div>
+    </section>
+</section>
+
+<section id="about" class="section">
+    <section class="about">
+        <h1>About Luna Vista Resort</h1>
+
+        <img src="images/cover.jpg" class="about-img" alt="Luna Vista Cover">
+
+        <p>
+            Luna Vista Resort is a luxurious beachfront destination designed
+            to offer guests a peaceful tropical escape. Located along the
+            beautiful shores of a pristine beach, the resort combines modern
+            comfort with the natural beauty of the island.
+        </p>
+
+        <div class="about-gallery">
+            <img src="images/pools.jpg" alt="Pools">
+            <img src="images/dining.jpg" alt="Dining">
+        </div>
+
+        <p>
+            Our resort features elegant accommodations, world-class amenities,
+            and breathtaking ocean views. Guests can enjoy relaxing spa
+            treatments, refreshing swims in our infinity pool, and delicious
+            beachside dining prepared with the finest tropical ingredients.
+        </p>
+
+        <img src="images/villa.jpg" class="about-img" alt="Villa">
+
+        <p>
+            At Luna Vista Resort, we believe every guest deserves an
+            unforgettable vacation filled with relaxation, adventure, and
+            exceptional hospitality. Whether you are visiting for a romantic
+            getaway, a family holiday, or a peaceful retreat, Luna Vista Resort
+            offers the perfect tropical experience.
+        </p>
+    </section>
+</section>
+
+<section id="reservation" class="section">
+    <div class="reservation-container">
+        <div class="reservation-slider">
+            <button class="prev" onclick="prevSlide()">❮</button>
+            <img id="slider-image" src="images/room1.jpg" alt="Room Preview">
+            <button class="next" onclick="nextSlide()">❯</button>
+        </div>
+
+        <div class="reservation-form">
+            <h2>Reservation Form</h2>
+            <p>Complete your information to secure your booking.</p>
+
+            <label>Full Name</label>
+            <input type="text">
+
+            <label>Email Address</label>
+            <input type="email">
+
+            <label>Phone Number</label>
+            <input type="text">
+
+            <div class="date-row">
+                <div>
+                    <label>Check-In Date</label>
+                    <input type="date">
+                </div>
+
+                <div>
+                    <label>Check-Out Date</label>
+                    <input type="date">
+                </div>
+            </div>
+
+            <div class="date-row">
+                <div>
+                    <label>Guests</label>
+                    <input type="number" min="1">
+                </div>
+
+                <div>
+                    <label>Room Type</label>
+                    <select>
+                        <option>Choose room</option>
+                        <option>Ocean View Room</option>
+                        <option>Luxury Suite</option>
+                        <option>Garden Villa</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Special Requests</label>
+            <textarea placeholder="Airport pickup, dietary needs, etc."></textarea>
+
+            <button class="reserve-btn" onclick="confirmBooking()">Confirm Reservation</button>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
